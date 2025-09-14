@@ -1,0 +1,14 @@
+C:\Users\krafe\Desktop\ООП\lab01\lab01\bin\Debug\net9.0\lab01.exe
+C:\Users\krafe\Desktop\ООП\lab01\lab01\bin\Debug\net9.0\lab01.deps.json
+C:\Users\krafe\Desktop\ООП\lab01\lab01\bin\Debug\net9.0\lab01.runtimeconfig.json
+C:\Users\krafe\Desktop\ООП\lab01\lab01\bin\Debug\net9.0\lab01.dll
+C:\Users\krafe\Desktop\ООП\lab01\lab01\bin\Debug\net9.0\lab01.pdb
+C:\Users\krafe\Desktop\ООП\lab01\lab01\obj\Debug\net9.0\lab01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\krafe\Desktop\ООП\lab01\lab01\obj\Debug\net9.0\lab01.AssemblyInfoInputs.cache
+C:\Users\krafe\Desktop\ООП\lab01\lab01\obj\Debug\net9.0\lab01.AssemblyInfo.cs
+C:\Users\krafe\Desktop\ООП\lab01\lab01\obj\Debug\net9.0\lab01.csproj.CoreCompileInputs.cache
+C:\Users\krafe\Desktop\ООП\lab01\lab01\obj\Debug\net9.0\lab01.dll
+C:\Users\krafe\Desktop\ООП\lab01\lab01\obj\Debug\net9.0\refint\lab01.dll
+C:\Users\krafe\Desktop\ООП\lab01\lab01\obj\Debug\net9.0\lab01.pdb
+C:\Users\krafe\Desktop\ООП\lab01\lab01\obj\Debug\net9.0\lab01.genruntimeconfig.cache
+C:\Users\krafe\Desktop\ООП\lab01\lab01\obj\Debug\net9.0\ref\lab01.dll
